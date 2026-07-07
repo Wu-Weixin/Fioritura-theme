@@ -1,5 +1,9 @@
 # Fioritura
 
+<p align="center">
+  <img src="assets/readme/fioritura-cover.png" alt="Fioritura 特色图：会唱歌的小房间" width="100%">
+</p>
+
 **Fioritura** 是我为自己的个人网站 [www.wuweixin.art](https://www.wuweixin.art/) 做的 WordPress 主题。  
 它基于开源主题 [Sakura](https://github.com/mashirozx/Sakura) 改造，但已经被我一路打磨成了一个更适合作曲家、音乐创作者和个人作品集的小站主题。
 在设计方向上，它也参考了 Sakura 分支主题 [Sakurairo](https://github.com/mirai-mamori/Sakurairo) 的部分思路：更柔和的二次元氛围、更强的个人站表达，以及比传统博客更丰富的首页和页面体验。
