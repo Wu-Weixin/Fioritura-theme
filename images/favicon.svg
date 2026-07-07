@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Fioritura theme icon">
+  <defs>
+    <linearGradient id="paper" x1="82" y1="48" x2="432" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff8ed"/>
+      <stop offset="1" stop-color="#efdcc2"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="184" y1="278" x2="292" y2="402" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6a3a8"/>
+      <stop offset="1" stop-color="#c94f66"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#paper)"/>
+  <path d="M86 287c92-37 211-43 340-17" fill="none" stroke="#243447" stroke-width="10" stroke-linecap="round" opacity=".22"/>
+  <path d="M92 325c96-38 218-43 334-13" fill="none" stroke="#243447" stroke-width="10" stroke-linecap="round" opacity=".27"/>
+  <path d="M101 362c94-35 207-38 311-9" fill="none" stroke="#243447" stroke-width="10" stroke-linecap="round" opacity=".22"/>
+  <ellipse cx="232" cy="341" rx="78" ry="54" transform="rotate(-21 232 341)" fill="#243447"/>
+  <path d="M303 150v179" fill="none" stroke="#243447" stroke-width="30" stroke-linecap="round"/>
+  <path d="M304 151c56 11 96 37 124 80" fill="none" stroke="#243447" stroke-width="26" stroke-linecap="round"/>
+  <path d="M304 206c47 9 78 32 99 70" fill="none" stroke="#243447" stroke-width="22" stroke-linecap="round"/>
+  <g transform="translate(232 341)">
+    <ellipse cx="0" cy="-35" rx="25" ry="39" fill="url(#petal)"/>
+    <ellipse cx="34" cy="-10" rx="25" ry="39" fill="url(#petal)" transform="rotate(72 34 -10)"/>
+    <ellipse cx="21" cy="31" rx="25" ry="39" fill="url(#petal)" transform="rotate(144 21 31)"/>
+    <ellipse cx="-21" cy="31" rx="25" ry="39" fill="url(#petal)" transform="rotate(216 -21 31)"/>
+    <ellipse cx="-34" cy="-10" rx="25" ry="39" fill="url(#petal)" transform="rotate(288 -34 -10)"/>
+    <circle r="23" fill="#f0b84e"/>
+    <circle r="9" fill="#fff8ed" opacity=".85"/>
+  </g>
+  <circle cx="378" cy="94" r="13" fill="#f0b84e"/>
+  <circle cx="415" cy="123" r="8" fill="#c94f66"/>
+</svg>

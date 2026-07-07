@@ -1,0 +1,782 @@
+{
+  "mouseover": [
+    {
+      "selector": ".post-lincenses a, article a[rel~='license']",
+      "text": [
+        "这篇曲子/文章采用 <span style=\"color:#E06020;\">CC BY-NC-SA 4.0</span> 许可 —— 署名·非商业·相同方式共享，转载记得标注出处哦~"
+      ],
+      "text_en": [
+        "This piece is under <span style=\"color:#E06020;\">CC BY-NC-SA 4.0</span> — attribution · non-commercial · share-alike. Please credit the source~"
+      ]
+    },
+    {
+      "selector": "article a[href^='http']:not(.ww-fr-card):not([rel~='license'])",
+      "text": [
+        "要看看 <span style=\"color:#E06020;\">{text}</span> 么？"
+      ],
+      "text_en": [
+        "Want to check out <span style=\"color:#E06020;\">{text}</span>?"
+      ]
+    },
+    {
+      "selector": ".post-content .post-title",
+      "text": [
+        "要看看文章 <span style=\"color:#E06020;\">{text}</span> 么？"
+      ],
+      "text_en": [
+        "Want to read the post <span style=\"color:#E06020;\">{text}</span>?"
+      ]
+    },
+    {
+      "selector": ".cd-top",
+      "text": [
+        "回到开始的地方吧~"
+      ],
+      "text_en": [
+        "Let's head back to the top~"
+      ]
+    },
+    {
+      "selector": ".single-reward",
+      "text": [
+        "喜欢这篇文章吗？，喜欢就打赏一下吧~<br> ヾ(≧∇≦*)ゝ"
+      ],
+      "text_en": [
+        "Like this post? Feel free to tip me~<br> ヾ(≧∇≦*)ゝ"
+      ]
+    },
+    {
+      "selector": "#video-btn",
+      "text": [
+        "想看视频吗？可以先从左下角关闭背景音乐呢~"
+      ],
+      "text_en": [
+        "Want to watch the video? You can turn off the background music at the bottom-left first~"
+      ]
+    },
+    {
+      "selector": "#video-stu",
+      "text": [
+        "想暂停吗？"
+      ],
+      "text_en": [
+        "Want to pause?"
+      ]
+    },
+    {
+      "selector": "#video-add",
+      "text": [
+        "重新播放哦~"
+      ],
+      "text_en": [
+        "Play it again~"
+      ]
+    },
+    {
+      "selector": ".site-title",
+      "text": [
+        "这枚朱印刻的是「蕤羽」——主人的斋号，也常拿来当笔名呢 (◍•ᴗ•◍)",
+        "点一下 LOGO，就能回到主人的小天地啦~ 🏠",
+        "主人叫站长，是位作曲家；Compositore 是意大利语的「作曲家」，不是名字哦~"
+      ],
+      "text_en": [
+        "The red seal reads '蕤羽 (Ruíyǔ)' — the master's studio name, which he also uses as a pen name (◍•ᴗ•◍)",
+        "Tap the LOGO to head back to the master's little world~ 🏠",
+        "The master is Your Name, a composer — 'Compositore' is just Italian for 'composer', not his name~"
+      ]
+    },
+    {
+      "selector": ".wechat",
+      "text": [
+        "微信~"
+      ],
+      "text_en": [
+        "WeChat~"
+      ]
+    },
+    {
+      "selector": ".guesswhat",
+      "text": [
+        "想知道是什么吗？刮开试试呀O(∩_∩)O"
+      ],
+      "text_en": [
+        "Curious what it is? Try scratching it off O(∩_∩)O"
+      ]
+    },
+    {
+      "selector": ".aplayer-play",
+      "text": [
+        "播放"
+      ],
+      "text_en": [
+        "Play"
+      ]
+    },
+    {
+      "selector": ".aplayer-pause",
+      "text": [
+        "暂停"
+      ],
+      "text_en": [
+        "Pause"
+      ]
+    },
+    {
+      "selector": ".hide-live2d",
+      "text": [
+        "哼，你会后悔的！"
+      ],
+      "text_en": [
+        "Hmph, you'll regret this!"
+      ]
+    },
+    {
+      "selector": ".switch-live2d",
+      "text": [
+        "变装！"
+      ],
+      "text_en": [
+        "Outfit change!"
+      ]
+    },
+    {
+      "selector": ".save-live2d",
+      "text": [
+        "保持微笑就好了~！"
+      ],
+      "text_en": [
+        "Just keep smiling~!"
+      ]
+    },
+    {
+      "selector": "#open-poi-player",
+      "text": [
+        "请问今天要来点音乐吗？"
+      ],
+      "text_en": [
+        "Care for some music today?"
+      ]
+    },
+    {
+      "selector": "#back-to-top",
+      "text": [
+        "回到开始的地方吧"
+      ],
+      "text_en": [
+        "Let's head back to the top"
+      ]
+    },
+    {
+      "selector": "#author",
+      "text": [
+        "该怎么称呼你呢"
+      ],
+      "text_en": [
+        "What should I call you?"
+      ]
+    },
+    {
+      "selector": "#email",
+      "text": [
+        "留下你的邮箱，注意查看回复通知哦"
+      ],
+      "text_en": [
+        "Leave your email, and watch for reply notifications~"
+      ]
+    },
+    {
+      "selector": "#url",
+      "text": [
+        "你的家在哪里呢，好让我去参观参观"
+      ],
+      "text_en": [
+        "Where's your home? I'd love to come visit~"
+      ]
+    },
+    {
+      "selector": ".commentbody",
+      "text": [
+        "认真填写哦，垃圾评论是禁止事项~<br><span style=\"color:#ff4000;\">图片仅支持BBCode！</span>"
+      ],
+      "text_en": [
+        "Please fill it in seriously — spam is not allowed~<br><span style=\"color:#ff4000;\">Images via BBCode only!</span>"
+      ]
+    },
+    {
+      "selector": ".comt-smilies label",
+      "text": [
+        "にっこにっこにー <img src=\"https://cdn.2heng.xin/wp-content/themes/Sakura/images/smilies/icon_niconiconi.gif\" alt=\":huaji:\" class=\"wp-smiley\" style=\"height: 1.5em; max-height: 1.5em;\"><img src=\"https://cdn.2heng.xin/wp-content/themes/Sakura/images/smilies/icon_reluctantly.gif\" alt=\":huaji:\" class=\"wp-smiley\" style=\"height: 1.5em; max-height: 1.5em;\"><img src=\"https://cdn.2heng.xin/wp-content/themes/Sakura/images/smilies/icon_niconiconi_t.gif\" alt=\":huaji:\" class=\"wp-smiley\" style=\"height: 1.5em; max-height: 1.5em;\">"
+      ],
+      "text_en": [
+        "Nico Nico Nii~ ٩(◕‿◕)۶"
+      ]
+    },
+    {
+      "selector": "#submit",
+      "text": [
+        "要提交了吗，收到回复会有邮件通知的哦~"
+      ],
+      "text_en": [
+        "Ready to submit? You'll get an email when someone replies~"
+      ]
+    },
+    {
+      "selector": ".changeSkin-gear",
+      "text": [
+        "可以换皮肤哦~"
+      ],
+      "text_en": [
+        "You can change the skin here~"
+      ]
+    },
+    {
+      "selector": ".previous",
+      "text": [
+        "看看上一篇文章吧"
+      ],
+      "text_en": [
+        "Take a look at the previous post"
+      ]
+    },
+    {
+      "selector": ".next",
+      "text": [
+        "看看下一篇文章吧"
+      ],
+      "text_en": [
+        "Take a look at the next post"
+      ]
+    },
+    {
+      "selector": ".dropdown-toggle",
+      "text": [
+        "这里是菜单"
+      ],
+      "text_en": [
+        "Here's the menu"
+      ]
+    },
+    {
+      "selector": "c-player a.play-icon",
+      "text": [
+        "想要听点音乐吗"
+      ],
+      "text_en": [
+        "Want to listen to some music?"
+      ]
+    },
+    {
+      "selector": "c-player div.time",
+      "text": [
+        "在这里可以调整<span style=\"color:#E06020;\">播放进度</span>呢"
+      ],
+      "text_en": [
+        "You can adjust the <span style=\"color:#E06020;\">playback progress</span> here"
+      ]
+    },
+    {
+      "selector": "c-player div.volume",
+      "text": [
+        "在这里可以调整<span style=\"color:#E06020;\">音量</span>呢"
+      ],
+      "text_en": [
+        "You can adjust the <span style=\"color:#E06020;\">volume</span> here"
+      ]
+    },
+    {
+      "selector": "c-player div.list-button",
+      "text": [
+        "<span style=\"color:#E06020;\">播放列表</span>里都有什么呢"
+      ],
+      "text_en": [
+        "What's in the <span style=\"color:#E06020;\">playlist</span>?"
+      ]
+    },
+    {
+      "selector": "c-player div.lyric-button",
+      "text": [
+        "有<span style=\"color:#E06020;\">歌词</span>的话就能跟着一起唱呢"
+      ],
+      "text_en": [
+        "With <span style=\"color:#E06020;\">lyrics</span> you can sing along~"
+      ]
+    },
+    {
+      "selector": "#white-bg",
+      "text": [
+        "默认是纯洁的白色~~"
+      ],
+      "text_en": [
+        "The default is pure white~~"
+      ]
+    },
+    {
+      "selector": "#gribs-bg",
+      "text": [
+        "格子控！"
+      ],
+      "text_en": [
+        "Grid lover!"
+      ]
+    },
+    {
+      "selector": "#sakura-bg",
+      "text": [
+        "樱花飞舞~"
+      ],
+      "text_en": [
+        "Cherry blossoms dancing~"
+      ]
+    },
+    {
+      "selector": "#KAdots-bg",
+      "text": [
+        "小点点~"
+      ],
+      "text_en": [
+        "Little dots~"
+      ]
+    },
+    {
+      "selector": "#totem-bg",
+      "text": [
+        "充满力量的橙色 (｡￫‿￩｡)"
+      ],
+      "text_en": [
+        "Full of powerful orange (｡￫‿￩｡)"
+      ]
+    },
+    {
+      "selector": "#pixiv-bg",
+      "text": [
+        "Pixiv的主题呢~ 什么？你还不知道 Pixiv 设置个人资料里可以换背景？！"
+      ],
+      "text_en": [
+        "The Pixiv theme~ What? You didn't know you can set a background in your Pixiv profile?!"
+      ]
+    },
+    {
+      "selector": "#bing-bg",
+      "text": [
+        "必应每日图片的说~~"
+      ],
+      "text_en": [
+        "Bing's daily image~~"
+      ]
+    },
+    {
+      "selector": "#dark-bg",
+      "text": [
+        "关灯！"
+      ],
+      "text_en": [
+        "Lights out!"
+      ]
+    },
+    {
+      "selector": ".prpr #live2d",
+      "text": [
+        "干嘛呢你，快把手拿开",
+        "鼠…鼠标放错地方了！",
+        "么么哒~ (*･´ω`･)っ"
+      ],
+      "text_en": [
+        "Hey, what are you doing — hands off!",
+        "Y-you put your mouse in the wrong place!",
+        "Mwah~ (*･´ω`･)っ"
+      ]
+    },
+    {
+      "selector": "#content article.post.post-list",
+      "text": [
+        "要看看这篇文章么？(｡･ω･｡)"
+      ],
+      "text_en": [
+        "Want to read this post? (｡･ω･｡)"
+      ]
+    },
+    {
+      "selector": ".ww-fl-mailnotify",
+      "text": [
+        "勾上我,有人回复你就会收到邮件哦~ (๑˃̵ᴗ˂̵)"
+      ],
+      "text_en": [
+        "Tick me and you'll get an email when someone replies~ (๑˃̵ᴗ˂̵)"
+      ]
+    },
+    {
+      "selector": ".comment-reply-link",
+      "text": [
+        "要回复 TA 吗?想好要说的话了嘛~ (๑˃̵ᴗ˂̵)",
+        "回复之前,先斟酌一下措辞哦 (´｡• ᵕ •｡`)",
+        "认真回复,你的每个字我都看着呢~"
+      ],
+      "text_en": [
+        "Replying to them? Got your words ready~ (๑˃̵ᴗ˂̵)",
+        "Think over your wording before you reply (´｡• ᵕ •｡`)",
+        "Reply from the heart — I'm reading every word~"
+      ]
+    },
+    {
+      "selector": ".ww-fr-teacher",
+      "text": [
+        "<span style=\"color:#E06020;\">{title}</span> 是主人的老师呢,要尊敬哦 (๑•̀ㅂ•́)و"
+      ],
+      "text_en": [
+        "<span style=\"color:#E06020;\">{title}</span> is my master's teacher — show some respect~ (๑•̀ㅂ•́)و"
+      ]
+    },
+    {
+      "selector": ".ww-fr-friend",
+      "text": [
+        "<span style=\"color:#E06020;\">{title}</span> 是主人的朋友呢 (◍•ᴗ•◍)"
+      ],
+      "text_en": [
+        "<span style=\"color:#E06020;\">{title}</span> is a friend of my master~ (◍•ᴗ•◍)"
+      ]
+    },
+    {
+      "selector": "#emotion-toggle",
+      "text": [
+        "挑个可爱的表情来点缀一下嘛~ (◍•ᴗ•◍)",
+        "戳一下,里面有好多小表情哦!",
+        "颜文字和 b 站小表情都在这儿呢~"
+      ],
+      "text_en": [
+        "Pick a cute emoji to spice it up~ (◍•ᴗ•◍)",
+        "Tap it — lots of little faces inside!",
+        "Kaomoji and bilibili stickers are all in here~"
+      ]
+    },
+    {
+      "selector": ".ww-fl-upload",
+      "text": [
+        "传张图给我看看嘛~ 点一下就能选本地图片哦 (◍•ᴗ•◍)",
+        "想晒图呀?点我选一张吧~",
+        "图片 5MB 以内,点一下上传!📷"
+      ],
+      "text_en": [
+        "Show me a picture~ tap to pick a local image (◍•ᴗ•◍)",
+        "Wanna share a pic? Tap me to choose one~",
+        "Up to 5MB — tap to upload! 📷"
+      ]
+    },
+    {
+      "selector": ".site-top a:has(.fa-fort-awesome)",
+      "text": [
+        "回到主人的小天地~ 🏠",
+        "首页有主人最新的动态哦 (｡･ω･｡)"
+      ],
+      "text_en": [
+        "Back to the master's little world~ 🏠",
+        "The homepage has the master's latest news~"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/biography/']",
+      "text": [
+        "想认识主人吗？这里写着他的故事呢 (◍•ᴗ•◍)",
+        "站长是谁？点进去就知道啦~"
+      ],
+      "text_en": [
+        "Curious about the master? His story is written here~ (◍•ᴗ•◍)",
+        "Who is Your Name? Click and find out~"
+      ]
+    },
+    {
+      "selector": ".site-top a:has(.fa-archive)",
+      "text": [
+        "主人的作品都收在这里啦，慢慢逛~ 🎼",
+        "音乐、乐谱、论文、影像…都在这个百宝箱里哦"
+      ],
+      "text_en": [
+        "All the master's works are kept here — take your time~ 🎼",
+        "Music, scores, thesis, video… all in this treasure chest~"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/audio/']",
+      "text": [
+        "戴上耳机，来听听主人的曲子吧~ 🎧",
+        "这里是主人的音频作品哦 (๑˃̵ᴗ˂̵)"
+      ],
+      "text_en": [
+        "Put on your headphones and hear the master's music~ 🎧",
+        "The master's audio works live here~ (๑˃̵ᴗ˂̵)"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/score/']",
+      "text": [
+        "五线谱上的小蝌蚪~ 主人的乐谱都在这里 🎵",
+        "想看谱子吗？主人写的乐谱都在这儿哦"
+      ],
+      "text_en": [
+        "Little tadpoles on the staff~ the master's scores are here 🎵",
+        "Want the sheet music? The master's scores are all here~"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/tesi/']",
+      "text": [
+        "主人认真写的论文，里面全是学问呢 📖",
+        "学术满满的一页，要不要拜读一下？"
+      ],
+      "text_en": [
+        "The master's thesis, written with care — full of scholarship 📖",
+        "A very academic page — care to give it a read?"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/video/']",
+      "text": [
+        "灯光、摄像、开始！主人的影像作品在这儿 🎬",
+        "想看动态的作品吗？点这里~"
+      ],
+      "text_en": [
+        "Lights, camera, action! The master's videos are here 🎬",
+        "Want to watch the moving works? Click here~"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/musgpr/']",
+      "text": [
+        "想聊聊音乐吗？和 MusGPT 说说话呀~ 💬",
+        "音乐上的问题，都可以问它哦 (◍•ᴗ•◍)"
+      ],
+      "text_en": [
+        "Feel like talking music? Have a chat with MusGPT~ 💬",
+        "Ask it anything about music~ (◍•ᴗ•◍)"
+      ]
+    },
+    {
+      "selector": ".site-top a:has(.fa-file-text)",
+      "text": [
+        "主人写的文字都在这里~ ✍️",
+        "随笔、博客…想读点文字吗？"
+      ],
+      "text_en": [
+        "The master's writings are all gathered here~ ✍️",
+        "Essays, blog… fancy some reading?"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/testo/']",
+      "text": [
+        "主人的随笔和文稿，字里行间都是心思呢",
+        "这里是主人写的文字作品哦"
+      ],
+      "text_en": [
+        "The master's essays and drafts — heart in every line",
+        "The master's written works are here~"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/blog/']",
+      "text": [
+        "敲敲键盘的日常碎碎念~ 来逛逛博客吧 ⌨️",
+        "主人的博客，记录着点点滴滴"
+      ],
+      "text_en": [
+        "Everyday keyboard musings~ come browse the blog ⌨️",
+        "The master's blog, recording little moments~"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/link/']",
+      "text": [
+        "友链和留言板都在这儿~ 来打个招呼吧！👋",
+        "想给主人留言吗？点这里 (๑˃̵ᴗ˂̵)"
+      ],
+      "text_en": [
+        "Friend links and the message board are here~ come say hi! 👋",
+        "Want to leave the master a message? Click here~ (๑˃̵ᴗ˂̵)"
+      ]
+    },
+    {
+      "selector": ".site-top a[href*='/contact/']",
+      "text": [
+        "想联系主人？写封信给他吧~ ✉️",
+        "有话想对主人说？这里可以哦"
+      ],
+      "text_en": [
+        "Want to reach the master? Write him a letter~ ✉️",
+        "Got something to tell the master? Right here~"
+      ]
+    },
+    {
+      "selector": ".js-toggle-search",
+      "text": [
+        "在找什么呢？让我帮你找找看~ 🔍",
+        "输入关键词，站内的小宝藏都能搜到哦"
+      ],
+      "text_en": [
+        "Looking for something? Let me help you search~ 🔍",
+        "Type a keyword and dig up the site's little treasures~"
+      ]
+    },
+    {
+      "selector": ".ww-bg-dice",
+      "text": [
+        "掷一下骰子，换张新壁纸吧~ 🎲",
+        "手气不错？说不定能换到你最喜欢的背景哦！",
+        "咕噜咕噜——换个心情，换张图~"
+      ],
+      "text_en": [
+        "Roll the dice for a fresh wallpaper~ 🎲",
+        "Feeling lucky? You might land on your favorite background!",
+        "Roll-roll — new mood, new picture~"
+      ]
+    },
+    {
+      "selector": ".ww-social a[href*='tencent']",
+      "text": [
+        "加主人的 QQ，一起唠唠嗑呀~ 🐧",
+        "叮咚~ 主人的 QQ 就在这里哦"
+      ],
+      "text_en": [
+        "Add the master on QQ and have a chat~ 🐧",
+        "Ding~ here's the master's QQ~"
+      ]
+    },
+    {
+      "selector": ".ww-social a[href*='weibo']",
+      "text": [
+        "关注主人的微博，追更不迷路~ 📱",
+        "微博上有主人的日常碎碎念哦"
+      ],
+      "text_en": [
+        "Follow the master on Weibo, never miss an update~ 📱",
+        "The master's daily musings are on Weibo~"
+      ]
+    },
+    {
+      "selector": ".ww-social a[href*='facebook']",
+      "text": [
+        "主人的 Facebook，海外的朋友看这里~ 👍",
+        "来 Facebook 上和主人做朋友吧"
+      ],
+      "text_en": [
+        "The master's Facebook — friends from abroad, look here~ 👍",
+        "Come be friends with the master on Facebook~"
+      ]
+    },
+    {
+      "selector": ".ww-social a[href*='github']",
+      "text": [
+        "主人也写代码哦，来 GitHub 逛逛吧~ 🐙",
+        "给主人的项目点个 star 嘛~ (๑•̀ㅂ•́)و"
+      ],
+      "text_en": [
+        "The master codes too — swing by his GitHub~ 🐙",
+        "Give the master's repos a little star~ (๑•̀ㅂ•́)و"
+      ]
+    },
+    {
+      "selector": ".ww-social a[href*='steam']",
+      "text": [
+        "主人也是个游戏玩家呢~ 要一起联机吗？🎮",
+        "看看主人在 Steam 上都玩些什么~"
+      ],
+      "text_en": [
+        "The master's a gamer too~ fancy a co-op session? 🎮",
+        "See what the master's been playing on Steam~"
+      ]
+    }
+  ],
+  "click": [
+    {
+      "selector": ".prpr #live2d",
+      "text": [
+        "是…是不小心碰到了吧",
+        "萝莉控是什么呀？",
+        "你看到我的小熊了吗？",
+        "再摸的话我可要报警了！⌇●﹏●⌇",
+        "110吗？这里有个变态一直在摸我 (ó﹏ò｡)"
+      ],
+      "text_en": [
+        "I-it was an accident, right?",
+        "What's a lolicon?",
+        "Have you seen my little bear?",
+        "Touch me again and I'll call the police! ⌇●﹏●⌇",
+        "Hello, officer? There's a pervert here who keeps touching me (ó﹏ò｡)"
+      ]
+    },
+    {
+      "selector": ".ww-fl-toggle",
+      "text": [
+        "让我看看下面藏了什么悄悄话~ 👀",
+        "展开看看大家都聊了些什么呀 (｡･ω･｡)",
+        "藏起来的话…是不是有小秘密?"
+      ],
+      "text_en": [
+        "Let me peek at the whispers down there~ 👀",
+        "Let's see what everyone's chatting about (｡･ω･｡)",
+        "Hiding them… is there a little secret?"
+      ]
+    },
+    {
+      "selector": ".poem-seal",
+      "text": [
+        "这是主人的印章呀,盖个章就作数啦~ (◍•ᴗ•◍)",
+        "红红的一枚印,是主人认真写字的证明呢",
+        "咔——盖章通过!✅"
+      ],
+      "text_en": [
+        "That's the master's seal — stamp it and it's official~ (◍•ᴗ•◍)",
+        "A little red seal, proof the master wrote with care",
+        "Ka-chunk — stamped and approved! ✅"
+      ]
+    },
+    {
+      "selector": ".ww-fr-teacher",
+      "text": [
+        "去拜访老师咯~ 要有礼貌哦 (๑•̀ㅂ•́)و",
+        "老师的主页,好好学习呀~",
+        "替我向老师问声好~ (◍•ᴗ•◍)"
+      ],
+      "text_en": [
+        "Off to visit a teacher~ Mind your manners (๑•̀ㅂ•́)و",
+        "The teacher's page — study hard~",
+        "Say hi to the teacher for me~ (◍•ᴗ•◍)"
+      ]
+    },
+    {
+      "selector": ".ww-fr-friend",
+      "text": [
+        "去朋友家串门咯~ 玩得开心呀 (◍•ᴗ•◍)",
+        "路上小心,记得回来找我玩哦! (づ￣ ³￣)づ",
+        "这可是主人的好朋友呢~"
+      ],
+      "text_en": [
+        "Off to visit a friend~ Have fun! (◍•ᴗ•◍)",
+        "Take care, and come back to me later! (づ￣ ³￣)づ",
+        "That's one of my master's dear friends~"
+      ]
+    },
+    {
+      "selector": ".ww-fl-verify",
+      "text": [
+        "让我看看…滴——是真人!验证通过 ✅",
+        "你该不会是机器人吧? 让我瞧瞧~",
+        "点一下就好,证明你不是坏蛋 (๑•̀ㅂ•́)و"
+      ],
+      "text_en": [
+        "Let me check… beep — human confirmed! ✅",
+        "You're not a robot, are you? Let me see~",
+        "One click to prove you're not a baddie (๑•̀ㅂ•́)و"
+      ]
+    },
+    {
+      "selector": ".ww-fl-mailnotify",
+      "text": [
+        "勾上啦!以后有回复第一时间通知你~ (｡･ω･｡)ﾉ♡",
+        "这样就不会错过任何一条回复咯~"
+      ],
+      "text_en": [
+        "Ticked! You'll be the first to know of any reply~ (｡･ω･｡)ﾉ♡",
+        "Now you won't miss a single reply~"
+      ]
+    }
+  ]
+}

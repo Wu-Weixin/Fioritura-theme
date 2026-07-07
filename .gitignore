@@ -1,0 +1,48 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# Local environment and secrets
+.env
+.env.*
+wp-config.php
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Logs, caches, and temporary files
+*.log
+*.tmp
+*.cache
+.sass-cache/
+.phpunit.result.cache
+
+# Database dumps and backups
+*.sql
+*.sql.gz
+*.sqlite
+*.bak
+*.backup
+*.orig
+
+# Packaged artifacts
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Site-specific private modules/content
+page-test.php
+inc/test-earapp-*.php
+wp-test/
+
+# Non-redistributable local font files kept out of the public repository
+assets/fonts/FZYouMaoZaiK.*
+inc/fonts/logo/FZYouMaoZaiK*

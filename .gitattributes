@@ -1,0 +1,29 @@
+# Auto-detect text files and normalize line endings.
+* text=auto
+
+# WordPress/theme source files.
+*.php  text eol=lf
+*.js   text eol=lf
+*.css  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.po   text eol=lf
+*.pot  text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+
+# Binary assets.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.cur  binary
+*.woff binary
+*.woff2 binary
+*.ttf  binary
+*.eot  binary
+*.mo   binary
+*.dat  binary

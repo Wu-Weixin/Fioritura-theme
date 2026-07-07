@@ -1,0 +1,4 @@
+Local cartoon avatar set — original generated artwork (kawaii-blob style).
+Created for the example.com clean-rebuild (Stage 2G-03C-REPAIR-A) by a self-authored
+deterministic SVG generator. No third-party assets/fonts/libraries used.
+License: CC0 1.0 (public domain dedication). Free for any use.

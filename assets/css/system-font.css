@@ -1,0 +1,27 @@
+/* ============================================================================
+   system-font.css - stable local font fallback.
+   Gives the theme a readable system Chinese/Latin stack without loading remote
+   webfonts. Kept deliberately small and loaded after the main visual contract.
+   ========================================================================== */
+
+html body {
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Helvetica Neue",
+        "PingFang SC",
+        "Hiragino Sans GB",
+        "Microsoft YaHei",
+        "Noto Sans CJK SC",
+        "Source Han Sans SC",
+        Arial,
+        sans-serif;
+}
+
+html body code,
+html body pre,
+html body kbd,
+html body samp,
+html body tt {
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+}
