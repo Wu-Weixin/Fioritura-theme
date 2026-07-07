@@ -127,8 +127,7 @@ body.dark #content article.post.post-list .info-meta a { color:#cfd2d8 !importan
 }
 body.dark .butterBar .butterBar-message, body.dark .butterBar p.butterBar-message { background: rgba(30,32,36,.55) !important; }
 
-/* 留言框背景 = 站主自己 P 的定制图(小巫巫最棒了),原本从作者的远程 view.moezx.cc 加载;
-   现改为子主题内的本地副本 —— 不再外链,而且是"你那张"图。样式复刻旧站(contain / no-repeat / right)。 */
+/* 留言框背景改为主题内本地副本,避免外链依赖。样式复刻旧站(contain / no-repeat / right)。 */
 .comment-respond textarea, #comment, .commentbody {
     background-image: url(../img/comment-bg.png) !important;
     background-size: contain !important;

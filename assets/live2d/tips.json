@@ -75,14 +75,14 @@
     {
       "selector": ".site-title",
       "text": [
-        "这枚朱印刻的是「蕤羽」——主人的斋号，也常拿来当笔名呢 (◍•ᴗ•◍)",
-        "点一下 LOGO，就能回到主人的小天地啦~ 🏠",
-        "主人叫站长，是位作曲家；Compositore 是意大利语的「作曲家」，不是名字哦~"
+        "这里可以换成你的站点标识或一句简短介绍 (◍•ᴗ•◍)",
+        "点一下 LOGO，就能回到站点首页啦~ 🏠",
+        "站长身份、笔名和简介都可以在主题文件里替换成自己的内容~"
       ],
       "text_en": [
-        "The red seal reads '蕤羽 (Ruíyǔ)' — the master's studio name, which he also uses as a pen name (◍•ᴗ•◍)",
-        "Tap the LOGO to head back to the master's little world~ 🏠",
-        "The master is Your Name, a composer — 'Compositore' is just Italian for 'composer', not his name~"
+        "Replace this with your site mark or a short introduction (◍•ᴗ•◍)",
+        "Tap the LOGO to head back to the homepage~ 🏠",
+        "The site owner identity, pen name, and bio can be replaced in the theme files~"
       ]
     },
     {

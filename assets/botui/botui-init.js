@@ -28,54 +28,53 @@ function bot_ui_ini() {
             action: choices.map(function (c) { return { text: (L === 'en' ? c.en : c.zh), value: c.value }; })
         });
     }
-    function photo(delay) { return botui.message.add({ delay: delay || 700, content: "![...](/wp-content/themes/Fioritura/assets/botui/botui-me.jpg)" }); }
 
     // ---- language choice first ----
     botui.action.button({
         delay: 650,
-        action: [{ text: "中文 🇨🇳", value: "zh" }, { text: "English 🇬🇧", value: "en" }]
+        action: [{ text: "中文", value: "zh" }, { text: "English", value: "en" }]
     }).then(function (res) {
         L = (res.value === 'en') ? 'en' : 'zh';
         start();
     });
 
     function start() {
-        say("诶嘿，Ciao～ 👋", "Hey, Ciao~ 👋", 500)
-        .then(function () { return say("我是站长，不过朋友们都喊我小巫啦 🎼", "I'm Your Name — but friends just call me Franco 🎼"); })
-        .then(function () { return say("一个超爱中国传统音乐的小小音乐人～ 🥰", "a little musician head-over-heels for Chinese traditional music~ 🥰"); })
+        say("你好，欢迎来到 Fioritura。", "Hello, welcome to Fioritura.", 500)
+        .then(function () { return say("这里是一段可替换的个人简介对话。", "This is a replaceable biography chat for your site."); })
+        .then(function () { return say("你可以把它改成你的经历、作品、链接，或者直接关闭这个页面模块。", "You can rewrite it with your story, works, links, or disable this page module."); })
         .then(function () { return ask([
-            { zh: "然后呢？😃", en: "Then what? 😃", value: "go" },
-            { zh: "少废话！😆", en: "Enough talk! 😆", value: "skip" }
+            { zh: "看看还能介绍什么", en: "What else can it show?", value: "go" },
+            { zh: "简短一点", en: "Keep it short", value: "short" }
         ]); })
-        .then(function (a) { if (a.value === 'skip') { photo(600); } else { part2(); } });
+        .then(function (a) { if (a.value === 'short') { summary(); } else { part2(); } });
     }
     function part2() {
-        say("😘", "😘", 500)
-        .then(function () { return say("我天天在鼓捣的一件事呀，就是研究咱们中国的传统音乐 🎶", "The thing I fiddle with every single day? Researching Chinese traditional music 🎶", 1400); })
-        .then(function () { return say("说白了，就是想使出浑身解数，把老祖宗的宝贝好好传下去嘛 😤✨", "Basically, I want to give it everything I've got to pass our ancestors' treasures on 😤✨", 1500); })
-        .then(function () { return say("我最想干的，是写出「真·中国音乐」——而不是那种披着中国皮的西方乐啦 🎵😉", "What I really want is to write music that's genuinely Chinese — not Western music in a Chinese costume 🎵😉"); })
-        .then(function () { return say("听着是有点狂哈…但也许有一天真被我搞成了呢？嘿嘿 ✨", "Sounds a bit cocky, I know… but maybe, just maybe, one day I'll actually pull it off? hehe ✨"); })
-        .then(function () { return say("哦对！我还是个 CS🔫 和各种 FPS 的狂魔，当年甚至差点跑去打职业哈哈哈 🎮", "Oh — and I'm a total CS 🔫 and FPS maniac; once I nearly went pro, hahaha 🎮"); })
-        .then(function () { return ask([{ zh: "那你当初咋想着做这个网站呀？🤔", en: "So why'd you build this site anyway? 🤔", value: "why" }]); })
+        say("你可以用它写一段轻松的自我介绍。", "You can use it for a warm personal introduction.", 700)
+        .then(function () { return say("比如你的职业、爱好、作品方向，以及希望访客先看哪里。", "For example: your role, interests, work, and where visitors should go first."); })
+        .then(function () { return say("默认文案不包含真实姓名、邮箱、学校、住址或私人经历。", "The default copy contains no real name, email, school, address, or private story."); })
+        .then(function () { return ask([{ zh: "访客点完之后呢？", en: "What happens next?", value: "next" }]); })
         .then(function () { part3(); });
     }
     function part3() {
-        say("就…感觉大家都有自己的小窝嘛～作曲家不整个网站好像有点说不过去哈哈", "Well… everyone's got their own little corner online~ a composer without a site feels a bit off, haha", 1000)
-        .then(function () { return say("其实吧，就是想有个好看的小角落，安安静静摆上我的作品，顺便在这儿跟你们唠唠嗑、分享分享 😌", "Honestly? I just wanted a pretty little nook to quietly keep my works — and to hang out, chat and share with you all here 😌"); })
-        .then(function () { return ask([{ zh: "那你咋会想着去学作曲呢？🎹", en: "And why composition? 🎹", value: "comp" }]); })
+        say("你可以继续引导访客去作品页、归档页、友链页或联系页。", "You can guide visitors to works, archives, friends, or contact pages.", 1000)
+        .then(function () { return say("如果不需要互动简介，也可以删除传记页面模板里这块 BotUI。", "If you do not need an interactive biography, remove the BotUI block from the biography template."); })
+        .then(function () { return ask([{ zh: "我应该改哪里？", en: "Where should I edit it?", value: "edit" }]); })
         .then(function () { part4(); });
     }
     function part4() {
-        say("唉，小时候被钢琴虐得死去活来，于是我一咬牙：那我去学作曲，换我来虐你们！哈哈哈 😏", "Ugh, piano lessons tormented me as a kid — so I gritted my teeth: I'll study composition and torment you all right back! hahaha 😏", 1000)
-        .then(function () { return say("放心放心～我真的不会写太难的！✈️", "Relax, relax~ I really won't write anything too hard! ✈️"); })
-        .then(function () { return ask([{ zh: "那对于未来，你有啥小目标吗？(ง•_•)ง", en: "Any little goals for the future? (ง•_•)ง", value: "future" }]); })
+        say("主要改这个文件里的 bot_ui_ini() 对话流程。", "Edit the bot_ui_ini() dialogue flow in this file.", 1000)
+        .then(function () { return say("页面标题和封面图在 page-biography.php 里。", "The page title and cover image are in page-biography.php."); })
+        .then(function () { return ask([{ zh: "好，最后一句", en: "One last line", value: "finish" }]); })
         .then(function () { part5(); });
     }
     function part5() {
-        say("嗯…其实也没啥宏伟蓝图啦", "Hmm… no grand master plan, really", 1000)
-        .then(function () { return say("我就想搞明白一件事：真正的中国音乐，到底长啥样", "I just want to figure out one thing: what real Chinese music actually looks like"); })
-        .then(function () { return say("然后嘛——把我写的中国音乐，带去全世界！🌏🤩", "and then — take the Chinese music I write out to the whole world! 🌏🤩"); })
-        .then(function () { return say("好啦好啦～那就请随便逛逛，Enjoy！ ^_^", "Alright alright~ make yourself at home, and Enjoy! ^_^", 1300); });
+        say("把这里换成你的声音，Fioritura 就会更像你的站点。", "Rewrite this in your own voice, and Fioritura will feel like your site.", 1000)
+        .then(function () { return say("祝你玩得开心。", "Have fun exploring.", 1300); });
+    }
+    function summary() {
+        say("这是一个开源主题的演示对话。", "This is a demo chat for an open-source theme.", 700)
+        .then(function () { return say("默认内容已经去掉个人身份和私人经历。", "The default content has been stripped of personal identity and private details."); })
+        .then(function () { return say("你可以放心替换成自己的介绍。", "You can safely replace it with your own introduction."); });
     }
 }
 
